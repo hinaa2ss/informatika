@@ -10,8 +10,6 @@ def findMax(arr):
 
     return maxV, maxI
 
-
-
 A = []
 print("Введите 5 элементов массива A:")
 for i in range(5):
